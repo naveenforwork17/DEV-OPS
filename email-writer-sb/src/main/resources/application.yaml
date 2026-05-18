@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: email-writer-sb
+
+  ai:
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY}
+        chat:
+          options:
+            model: gemini-3-flash-preview
+
+server:
+  port: 8080
